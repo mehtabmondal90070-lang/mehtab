@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; frame-src 'self' https://www.google.com https://maps.google.com; frame-ancestors 'none'; upgrade-insecure-requests" />
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()" />
+  <title>Contact | MQ&S Engineers</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <div class="brand">
+        <div class="brand-badge">MQ</div>
+        <div>
+          <h1>MQ&S ENGINEERS</h1>
+          <p>Powering industrial progress</p>
+        </div>
+      </div>
+      <button class="menu-toggle" aria-expanded="false" aria-label="Toggle navigation">
+        <span>☰</span> Menu
+      </button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html">Services</a>
+        <a href="project.html">Projects</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-badge">Get in touch</p>
+          <h2>Let’s talk about your next industrial project.</h2>
+          <p>Share your requirements and we’ll get back to you with a clear plan, project estimate, and next steps for execution.</p>
+          <div class="hero-actions">
+            <a href="https://wa.me/919831214861" class="btn btn-primary">Message on WhatsApp</a>
+            <a href="tel:9831214861" class="btn btn-secondary">Call now</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Contact options</h3>
+          <ul class="hero-highlights">
+            <li><span>📞</span> Phone: +91 98312 14861</li>
+            <li><span>💬</span> WhatsApp: Open for quick project discussions</li>
+            <li><span>📍</span> Site visits available all over India</li>
+            <li><span>⏱️</span> Fast response for urgent maintenance and quotations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Reach us directly</h3>
+            <p>We’re happy to discuss new projects, estimate requests, and ongoing support requirements.</p>
+            <ul class="contact-points">
+              <li>
+                <div>
+                  <strong>Phone</strong>
+                  <p>+91 98312 14861</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <p>Send your requirements directly for a quick reply</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Service areas</strong>
+                  <p>Industrial maintenance, electrical installation, fabrication, and project support</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <h3>Quick enquiry form</h3>
+            <p class="form-help">Your enquiry will be sent directly to our email inbox.</p>
+            <form
+              class="contact-form"
+              data-contact-form
+              data-direct-submit="true"
+              action="https://formsubmit.co/sajahanmondal4861@gmail.com"
+              method="POST"
+            >
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_subject" value="New enquiry from MQ&S Engineers" />
+              <input type="hidden" name="_template" value="box" />
+              <input type="hidden" name="_next" value="/contact.html" />
+              <div class="form-grid">
+                <label class="form-row">
+                  Name
+                  <input class="form-input" type="text" name="name" placeholder="Your name" required />
+                </label>
+                <label class="form-row">
+                  Email
+                  <input class="form-input" type="email" name="email" placeholder="you@example.com" required />
+                </label>
+                <label class="form-row">
+                  Phone
+                  <input class="form-input" type="tel" name="phone" placeholder="Phone number" />
+                </label>
+                <label class="form-row">
+                  Company
+                  <input class="form-input" type="text" name="company" placeholder="Company name" />
+                </label>
+              </div>
+              <label class="form-row">
+                Service needed
+                <select class="form-input form-select" name="service">
+                  <option>Electrical & Panel Work</option>
+                  <option>Industrial Fabrication</option>
+                  <option>Painting & Finishing</option>
+                  <option>Maintenance & Troubleshooting</option>
+                  <option>Project Support</option>
+                </select>
+              </label>
+              <label class="form-row">
+                Project details
+                <textarea class="form-textarea" name="details" placeholder="Tell us about your requirement, site location, and timeline" required></textarea>
+              </label>
+              <label class="form-row">
+                Attach document (optional)
+                <input class="form-input" type="file" name="attachment" accept="*/*" />
+                <small class="form-help">You can upload a PDF, image, or any other document.</small>
+              </label>
+              <div class="contact-actions">
+                <button type="submit" class="btn btn-primary">Send enquiry</button>
+                <a href="mailto:sajahanmondal4861@gmail.com" class="btn btn-secondary">Email us</a>
+                <a href="https://wa.me/919831214861" class="btn btn-secondary">WhatsApp</a>
+              </div>
+              <p class="form-status" data-contact-status></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-inner">
+        <div class="location-card">
+          <div class="location-copy">
+            <p class="hero-badge">Company location</p>
+            <h3>Open our location directly in Google Maps</h3>
+            <p>Use the button below to open Google Maps instantly, or view the embedded location map on this page.</p>
+            <div class="contact-actions">
+              <a href="https://www.google.com/maps?q=22.4502355,88.3999624&z=16" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open in Google Maps</a>
+              <a href="https://www.google.com/maps?q=22.4502355,88.3999624&z=16" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Share location link</a>
+            </div>
+          </div>
+          <div class="map-frame">
+            <iframe
+              title="MQ&S Engineers location on Google Maps"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=22.4502355,88.3999624&z=16&output=embed"
+              allowfullscreen
+              aria-label="Embedded Google Map for MQ&S Engineers"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 MQ&S Engineers. Built for reliable industrial performance.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
